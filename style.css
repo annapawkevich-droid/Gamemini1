@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  background: #222;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+#gameCanvas {
+  background: #333;
+  display: block;
+  margin: auto;
+  border: 2px solid #fff;
+}
+
+#score {
+  color: #fff;
+  text-align: center;
+  font-size: 20px;
+  margin-top: 10px;
+}
